@@ -1,3 +1,5 @@
+> **Moved:** this project now lives in [agent-guard](https://github.com/yksanjo/agent-guard) as [`agent_guard.pii_check`](https://github.com/yksanjo/agent-guard/blob/main/docs/pii_check.md), with its full history. This repo is archived.
+
 # agent-pii-check
 
 Offline PII scanner for agent traces and artifacts.
